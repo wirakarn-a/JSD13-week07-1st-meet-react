@@ -1,14 +1,15 @@
-import Section from "./components/Section";
+import NavBar from "./components/์NavBar";
+import HeroSection from "./components/HeroSection";
+import ProductsGallery from "./components/ProductsGallery";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen flex justify-center bg-blue-950">
-      <div className="p-6 gap-y-6 flex flex-col justify-start w-[80%] lg:w-[70%]">
-        <h1 className="w-full p-6 bg-amber-100 font-extrabold">
-          React App Starter
-        </h1>
-        <Section/>
-      </div>
+    <div className="flex flex-col justify-center items-center bg-red-500 w-full">
+      <NavBar />
+      <HeroSection />
+      <ProductsGallery />
+      <Footer />
     </div>
   );
 }
